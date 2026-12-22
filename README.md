@@ -8,7 +8,9 @@ Cada personagem do seriado "Chaves" exibe uma frase retornada de uma aplicação
 
 ## Personagem/Linguagem de Programação/URL
 
-<table>
+<div style="background-color: white; color: black; padding: 10px; border-radius: 8px;">
+
+<table style="background-color: white; color: black;">
     <tr>
         <th colspan="2" style="text-align: center;">Personagem</th>
         <th style="text-align: center;">Linguagem de Programação</th>
@@ -152,8 +154,9 @@ Cada personagem do seriado "Chaves" exibe uma frase retornada de uma aplicação
         <td style="text-align: center;"><img src="frontend/img/programming-languages/gleam.webp" alt="Gleam" height="50"></td>
         <td style="text-align: center;">http://localhost:8023</td>
     </tr>
-</table> 
- 
+</table>
+
+</div>
 
 ## Rodando o Projeto
 
